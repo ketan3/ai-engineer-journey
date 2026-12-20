@@ -34,6 +34,7 @@ I'm building an AI engineering portfolio by learning concepts, writing code, exp
 | Folder | Description |
 | --- | --- |
 | [`02-numpy/`](02-numpy/README.md) | NumPy arrays, indexing, broadcasting, statistical operations, reshaping, and ML examples |
+| [`03-pandas/`](03-pandas/) | DataFrame selection, salary statistics, data cleaning, and churn analysis |
 
 More notebooks, exercises, and projects will be added as I progress.
 
@@ -58,13 +59,25 @@ git clone https://github.com/ketan3/ai-engineer-journey.git
 cd ai-engineer-journey
 ```
 
-Install NumPy:
+Install NumPy and pandas:
 
 ```bash
-python -m pip install numpy
+python -m pip install numpy pandas
 ```
 
 Start with the [NumPy learning notes](02-numpy/README.md). Code snippets can be run in Python or Jupyter Notebook.
+
+### Pandas practice
+
+Run both scripts from the repository root. They include fictional data.
+
+```bash
+python 03-pandas/employee_basics.py
+python 03-pandas/churn_by_plan.py
+```
+
+1. [Employee basics](03-pandas/employee_basics.py) explores `loc`, `iloc`, and the salary distribution. Try selecting salary with single and double brackets. How does the shape change?
+2. [Churn by plan](03-pandas/churn_by_plan.py) removes duplicate records and groups customers by plan. Two of three Basic customers left, giving a churn rate of 66.7%. Change customer 7's missing outcome to 1 and predict the new Pro rate before running it again.
 
 ## 📈 How I'm Using This Repository
 

@@ -4,6 +4,12 @@ A hands-on learning repository documenting my journey from Python fundamentals t
 
 I'm building an AI engineering portfolio by learning concepts, writing code, experimenting with datasets, and applying what I learn to real-world projects.
 
+## 📝 Practice log
+
+**22 December 2026 · Python**
+
+I solved today's practice questions on functions, variables, and conditionals. Finding the second-largest distinct number took the most time. The key was figuring out when to update each value. If a new number takes first place, the old largest moves into second place. A repeated maximum changes neither value.
+
 ## 🎯 Goals
 
 - Strengthen Python, numerical computing, and data analysis skills.
